@@ -30,7 +30,7 @@ O projeto possui um teste unitário e um teste de integração que cobrem as pri
 
 ## Pre-requisitos:
 - Java 21
-- Gradle
+- Gradle (opcional, pois o projeto já possui o wrapper do Gradle)
 - PostgreSQL
 - IDE de desenvolvimento (como IntelliJ IDEA ou Eclipse)
 
