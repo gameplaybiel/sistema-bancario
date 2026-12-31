@@ -41,14 +41,14 @@ public class Account {
 
     // Regras de negócios
     public void deposit(Money amount){
-        if (amount.isNegativeOrZero()){
+        if (amount == null || amount.isNegativeOrZero()){
             throw new DomainException("O valor do depósito precisa ser maior que 0.");
         }
         this.balance = this.balance.add(amount);
     }
 
     public void withdraw(Money amount){
-        if (amount.isNegativeOrZero()){
+        if (amount == null || amount.isNegativeOrZero()){
             throw new DomainException("O valor do saque precisa ser maior do que zero.");
         }
         if(!this.balance.isGreaterThanOrEqualTo(amount)){
