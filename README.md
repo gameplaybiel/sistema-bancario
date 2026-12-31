@@ -1,7 +1,7 @@
 # Sistema Bancário
 
 ## Descrição:
-Um sistema bancário desenvolvido em Java com Spring Boot utilizando a arquitetura DDD (Domain-Driven Design). O sistema permite a gestão de contas bancárias, incluindo funcionalidades como abrir contas, realizar saques, depositos, transferir valores entre contas e consultar o saldo disponível. O projeto é estruturado em camadas, seguindo boas práticas de desenvolvimento e princípios SOLID.
+Um sistema bancário que foi desenvolvido em Java com Spring Boot utilizando a arquitetura DDD (Domain-Driven Design). O sistema permite a gestão de contas bancárias, incluindo funcionalidades como abrir contas, realizar saques, depositos, transferir valores entre contas e consultar o saldo disponível. O projeto é estruturado em camadas, seguindo boas práticas de desenvolvimento e princípios SOLID.
 
 ## Funcionalidades:
 - Abrir conta bancária
